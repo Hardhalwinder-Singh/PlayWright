@@ -14,7 +14,7 @@ const config = ({
 
   use: {
   
-    browserName: 'firefox',
+    browserName: 'chromium',
     fullPage: true,
     maximized: true,
     headless: false, // to see the browser in action
