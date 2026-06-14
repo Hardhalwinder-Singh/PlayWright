@@ -43,7 +43,7 @@ const config = ({
   // },
 
 });
-module.exports = config; // means defineConfig is the default
+// module.exports = config; // means defineConfig is the default
 //  export of this file and it can be imported in other files using
 //  require or import statement and will be used accross whole project
 

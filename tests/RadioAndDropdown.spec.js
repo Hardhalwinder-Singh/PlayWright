@@ -16,7 +16,8 @@ test('Radio and Dropdown test', async ({page}) =>
    const signInBtnLocator = await page.locator('#signInBtn');
    const dropDownLocator = await page.locator('select.form-control');
    
-   const radioBtnLocator = await page.locator("span.radiotextsty, span:has-text('Admin')");
+   const radioBtnLocator = await page.locator('span.radiotextsty:has-text("Admin")');
+  console.log(await radioBtnLocator.textContent()); //get the text content of the radio button with text Admin and User
    const adminRadioButton =  await radioBtnLocator.getByText('Admin');
    const userRadioButton =  await radioBtnLocator.getByText('User');
    const blinkingTextLocator = await page.locator(`a[href*='ra']`);
